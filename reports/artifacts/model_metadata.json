@@ -1,0 +1,72 @@
+{
+  "selected_model": "Voting (Soft - Weighted)",
+  "base_estimators": [
+    "LogisticRegression",
+    "RandomForestClassifier",
+    "GradientBoostingClassifier"
+  ],
+  "soft_voting_weights_lr_rf_gb": [
+    3.61,
+    3.11,
+    3.28
+  ],
+  "engineered_features": [
+    "SatisfactionScore",
+    "OverTime_Travel_Risk",
+    "TenureRatio",
+    "RoleStagnationRatio",
+    "IncomePerLevel",
+    "ExperiencePerCompany",
+    "NoStockAndLowTenure",
+    "ZeroTrainingFlag"
+  ],
+  "dropped_columns": [
+    "EmployeeCount",
+    "Over18",
+    "StandardHours",
+    "EmployeeNumber"
+  ],
+  "train_size": 1176,
+  "test_size": 294,
+  "cv_folds": 5,
+  "random_state": 42,
+  "default_threshold": 0.5,
+  "f1_optimal_threshold": 0.2847,
+  "best_params": {
+    "logistic_regression": {
+      "solver": "lbfgs",
+      "penalty": "l2",
+      "class_weight": null,
+      "C": 2.636650898730358
+    },
+    "random_forest": {
+      "n_estimators": 200,
+      "min_samples_split": 10,
+      "min_samples_leaf": 4,
+      "max_features": "log2",
+      "max_depth": 16,
+      "class_weight": null
+    },
+    "gradient_boosting": {
+      "subsample": 0.7,
+      "n_estimators": 300,
+      "min_samples_leaf": 2,
+      "max_depth": 2,
+      "learning_rate": 0.08
+    }
+  },
+  "test_metrics_default_0.50": {
+    "Accuracy": 0.8707,
+    "Precision": 0.7647,
+    "Recall": 0.2766,
+    "F1-Score": 0.4062,
+    "ROC-AUC": 0.8086
+  },
+  "test_metrics_optimal_thr": {
+    "Accuracy": 0.8605,
+    "Precision": 0.56,
+    "Recall": 0.5957,
+    "F1-Score": 0.5773,
+    "ROC-AUC": 0.8086
+  }
+}
