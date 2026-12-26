@@ -2,9 +2,6 @@
 
 A reproducible, leak-free machine learning project that analyzes employee turnover patterns and predicts attrition risk using a **hybrid Voting Classifier** ensemble combining **Logistic Regression**, **Random Forest**, and **Gradient Boosting**.
 
-**Done By:** Team Neural Nexus  
-**Dataset:** `data/raw/HR_Employee_Attrition.csv` (1,470 employees × 35 columns | 16.12% attrition rate, 5.20:1 class imbalance)
-
 ---
 
 ## 1. Project Overview
